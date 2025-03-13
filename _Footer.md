@@ -61,7 +61,7 @@ Defines material penetration properties.
    FTransform LaunchTransform(FRotator::ZeroRotator, StartLocation);
    ProjectileSubsystem->FireProjectile(Instigator, 1, BulletData, {}, LaunchTransform, OnBulletProjectileHit, OnBulletHitImpact, OnBulletHitRicochet);
    ```
-
+![](![Projectile Subsystem](images/![Projectile Subsystem Example](images/projectile_example.png)))
 ## Debugging
 - **Enable `bDebugPath`** in `FProjectileDebugData` to visualize bullet trajectory.
 - **Adjust `ImpactRadius`** to highlight impact points.
@@ -76,6 +76,10 @@ Defines material penetration properties.
 - Improved bullet spread calculations
 - Advanced material-based deformation effects
 - Optimized memory management for high bullet counts
+
+## Support
+
+For support, Join Discord Server https://discord.gg/7nZ5UjE6
 
 ---
 **Author:** Md Rahat Chowdhury
