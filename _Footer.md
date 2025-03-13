@@ -61,7 +61,7 @@ Defines material penetration properties.
    FTransform LaunchTransform(FRotator::ZeroRotator, StartLocation);
    ProjectileSubsystem->FireProjectile(Instigator, 1, BulletData, {}, LaunchTransform, OnBulletProjectileHit, OnBulletHitImpact, OnBulletHitRicochet);
    ```
-![Bullet Projectile Blueprint Implementation](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/BPS_Function_001.png)
+![Bullet Projectile Blueprint Implementation](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/BPS_Implementation_001.png)
 
 
 
