@@ -103,7 +103,7 @@ Defines material penetration properties.
 #### Add specific tag to the GCN Impact & Ricocheet
 ![GCN tag](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/GCN_Burst_Rifle.png)
 
-#### Customize Burst Effects like decals, sounds, particles effects
+### Customize Burst Effects like decals, sounds, particles effects
 ![GCN_Effects](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/GCN_Rifle_Effects.png)
 
 ## Debugging
