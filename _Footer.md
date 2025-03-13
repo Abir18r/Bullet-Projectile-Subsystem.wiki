@@ -1,4 +1,4 @@
-# Bullet Projectile System
+# Advanced Bullet Projectile System
 
 ## Overview
 This system provides a robust, high-performance bullet projectile simulation for Unreal Engine. It uses the **Gameplay Ability System (GAS)** for hit notifications and features advanced physics calculations, including penetration, ricochet, and drag force. 
