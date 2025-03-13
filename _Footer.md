@@ -96,12 +96,21 @@ Defines material penetration properties.
 ![GCN Impact Tag](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/ImpactTag.png)
 
 ### GameplayCue Notify tag for GCN Ricochet
-![GCN Impact Tag](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/RicochetTag.png)
+![GCN Ricochet Tag](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/RicochetTag.png)
+
+### Create individual GameplayNotifyCue_Burst (GCN) for Impact and ricochet
+![GCN(Burst)](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/GCN_BlueprintCreate.png)
+#### Add specific tag to the GCN Impact & Ricocheet
+![GCN tag](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/GCN_Burst_Rifle.png)
+
+#### Customize Burst Effects like decals, sounds, particles effects
+![GCN_Effects](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/GCN_Rifle_Effects.png)
 
 ## Debugging
 - **Enable `bDebugPath`** in `FProjectileDebugData` to visualize bullet trajectory.
 - **Adjust `ImpactRadius`** to highlight impact points.
 - **Use `DrawDebugLine()`** calls for real-time debugging.
+![DA_Projectile Debug](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/Debug.png)
 
 ## Dependencies
 - Unreal Engine GAS (Gameplay Ability System)
