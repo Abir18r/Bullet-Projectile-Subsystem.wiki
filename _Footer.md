@@ -61,7 +61,10 @@ Defines material penetration properties.
    FTransform LaunchTransform(FRotator::ZeroRotator, StartLocation);
    ProjectileSubsystem->FireProjectile(Instigator, 1, BulletData, {}, LaunchTransform, OnBulletProjectileHit, OnBulletHitImpact, OnBulletHitRicochet);
    ```
-![Bullet Projectile ](https://github.com/tranek/GASDocumentation/raw/master/Images/setbycaller.png)
+![Bullet Projectile Blueprint Implementation](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/BPS_Function_001.png)
+
+
+
 ## Debugging
 - **Enable `bDebugPath`** in `FProjectileDebugData` to visualize bullet trajectory.
 - **Adjust `ImpactRadius`** to highlight impact points.
