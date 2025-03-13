@@ -47,6 +47,8 @@ Defines material penetration properties.
 4. **Enable debug options** to visualize projectile behavior during development.
 
 ## How to Use
+# C++:
+
 1. **Include the subsystem header:**
    ```cpp
    #include "BulletProjectileSubsystem.h"
@@ -61,6 +63,7 @@ Defines material penetration properties.
    FTransform LaunchTransform(FRotator::ZeroRotator, StartLocation);
    ProjectileSubsystem->FireProjectile(Instigator, 1, BulletData, {}, LaunchTransform, OnBulletProjectileHit, OnBulletHitImpact, OnBulletHitRicochet);
    ```
+## Blueprint Implementation:
 ![Bullet Projectile Blueprint Implementation](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/BPS_Implementation_001.png)
 
 
