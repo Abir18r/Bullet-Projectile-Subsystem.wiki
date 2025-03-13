@@ -47,7 +47,7 @@ Defines material penetration properties.
 4. **Enable debug options** to visualize projectile behavior during development.
 
 ## How to Use
-# C++:
+### C++:
 
 1. **Include the subsystem header:**
    ```cpp
@@ -63,10 +63,40 @@ Defines material penetration properties.
    FTransform LaunchTransform(FRotator::ZeroRotator, StartLocation);
    ProjectileSubsystem->FireProjectile(Instigator, 1, BulletData, {}, LaunchTransform, OnBulletProjectileHit, OnBulletHitImpact, OnBulletHitRicochet);
    ```
-## Blueprint Implementation:
+### Blueprint Implementation:
+
 ![Bullet Projectile Blueprint Implementation](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/BPS_Implementation_001.png)
+#### Add Projectile data by projectile data asset
+![Add Bullet Projectile Data Asset](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/BPS_ProjectileData.png)
 
+#### Add Physical surface in Projects Settings
+![Physical Surface](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/Physical%20Surface.png)
 
+![Surface Data](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/SurfaceData.png)
+
+![Joules](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/PSM_Joules.png)
+
+![Impact Angle Gradient](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/PSM_ImpactAngle.png)
+
+![Impact Angle Z Intercept](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/PSM_ImpactZIntercept.png)
+
+![Velocity Gradient](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/PSM_VelocityGradient.png)
+
+![Velocity Z Intercept](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/PSM_VelocityZ.png)
+
+![Min Velocity to Penetrate](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/PSM_MiniVelocity.png)
+
+#### Add Surface data to projectile data asset
+![DA_Surface to DA_Projectile](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/PSDA_SurfaceData.png)
+
+#### Select collision channel according to your needs
+![Collision Channel](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/Collision%20Channel.png)
+
+#### GameplayCue Notify tag for GCN Impact
+![GCN Impact Tag](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/ImpactTag.png)
+
+#### GameplayCue Notify tag for GCN Ricochet
+![GCN Impact Tag](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/RicochetTag.png)
 
 ## Debugging
 - **Enable `bDebugPath`** in `FProjectileDebugData` to visualize bullet trajectory.
