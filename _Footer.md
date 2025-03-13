@@ -55,11 +55,7 @@ Defines material penetration properties.
    ```cpp
    UBulletProjectileSubsystem* ProjectileSubsystem = GetWorld()->GetSubsystem<UBulletProjectileSubsystem>();
    ```
-3. **Prepare projectile parameters:**
-   ```cpp
-   UProjectileData* BulletData = LoadObject<UProjectileData>(nullptr, TEXT("/Game/Data/BulletData.BulletData"));
-   ```
-4. **Define launch parameters and fire the projectile:**
+3. **Define launch parameters and fire the projectile:**
    ```cpp
    FVector StartLocation = Instigator->GetActorLocation();
    FTransform LaunchTransform(FRotator::ZeroRotator, StartLocation);
