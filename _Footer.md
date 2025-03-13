@@ -100,7 +100,8 @@ Defines material penetration properties.
 
 ### Create individual GameplayNotifyCue_Burst (GCN) for Impact and ricochet
 ![GCN(Burst)](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/GCN_BlueprintCreate.png)
-#### Add specific tag to the GCN Impact & Ricocheet
+
+### Add specific tag to the GCN Impact & Ricocheet
 ![GCN tag](https://github.com/Abir18r/Bullet-Projectile-Subsystem/blob/main/Images/GCN_Burst_Rifle.png)
 
 ### Customize Burst Effects like decals, sounds, particles effects
